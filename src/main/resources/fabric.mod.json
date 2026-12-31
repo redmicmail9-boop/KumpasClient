@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "kumpas-client",
+  "version": "${version}",
+  "name": "Kumpas Client",
+  "description": "Client-side utility and seed map mod.",
+  "license": "MIT",
+  "icon": "assets/kumpas-client/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.kumpas.fabric.KumpasFabric"] },
+  "mixins": ["kumpas.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}

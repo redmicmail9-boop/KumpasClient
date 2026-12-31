@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "dev.kumpas.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["HudMixin", "ScreenEffectMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
